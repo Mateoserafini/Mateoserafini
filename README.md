@@ -33,10 +33,6 @@ Diseño, construyo y llevo a producción aplicaciones web completas — combinan
   Plataforma web de adopción, tránsito y seguimiento fotográfico post-adopción animal (6 meses). Trabajo Final Integrador de la UTN en equipo — rol principal en frontend e integración.  
   `React` `TypeScript` `Node.js` `Prisma` `PostgreSQL` `Cron jobs` `340 tests automatizados`
 
-- **[Kit Korean Translation](https://github.com/Mateoserafini/kit-korean-translation)** *(en desarrollo activo)*  
-  Herramienta de IA aplicada para armar glosarios por lote de novelas web coreanas utilizando la **API de Gemini**.  
-  `JavaScript` `Gemini API` `IA Aplicada`
-
 ---
 
 ### Stack técnico
