@@ -19,14 +19,14 @@ Desarrollo y llevo a producción aplicaciones web completas — combinando ingen
 - 🛠️ Llevo productos de punta a punta: modelo de datos, API, interfaz, testing automatizado, CI/CD y despliegue en producción.
 - ✅ Cuido las partes que hacen al software confiable: validación de esquemas, autenticación segura y suites de tests automatizados.
 - 🤖 Integro flujos modernos de desarrollo asistido por IA en mi trabajo diario.
-- 🎓 **Tecnicatura Universitaria en Programación (UTN)** — cursada finalizada, en instancia de defensa final.
+- 🎓 **Tecnicatura Universitaria en Programación (UTN)** — cursada finalizada, defensa final en marzo 2027.
 
 ---
 
 ### Proyectos en producción
 
 - **[Modular Hub](https://modular-hub.matuserafini.com)** · [repositorio](https://github.com/Mateoserafini/utilities-modular-hub)
-  PWA multi-usuario en producción: gestor de gastos (dólar en vivo e impuestos de tarjeta), habit tracker, recordatorios con Web Push (Upstash QStash), grupos de gastos compartidos y calculadoras financieras.
+  PWA multi-usuario en uso diario real con cuenta demo 24h en 1 clic y 5 módulos activos: gestor de gastos (dólar en vivo e impuestos de tarjeta), habit tracker, recordatorios con Web Push (Upstash QStash), grupos de gastos compartidos y calculadoras financieras.
   `pnpm monorepo` `React 19` `TypeScript` `Tailwind 4` `Express 5` `PostgreSQL` `Drizzle` `JWT + Google OAuth` `Upstash QStash` `Playwright` `GitHub Actions`
 
 - **[Gestora de Alumnos](https://gestora-alumnos.matuserafini.com/)** · [repositorio](https://github.com/Mateoserafini/gestor-alumnos)
