@@ -48,10 +48,10 @@ Desarrollo y llevo a producción aplicaciones web completas — combinando ingen
 <details>
 <summary><b>Ver lista completa</b></summary>
 
-- **Frontend:** TypeScript, JavaScript, React 19, Vite, Tailwind CSS, Astro, Zustand, TanStack Query
-- **Backend & datos:** Node.js, Express 5, Python, FastAPI, PostgreSQL (Neon / Docker), Drizzle ORM, Prisma ORM, Zod, SQL
-- **Auth e integraciones:** JWT (access + refresh httpOnly), Google OAuth 2.0, Upstash QStash (Web Push), Resend, Cloudinary
-- **Calidad & deploy:** Vitest, Supertest, Testing Library, Playwright, GitHub Actions, pnpm workspaces, Vercel, Docker
+- **Frontend:** TypeScript, JavaScript, React 19, Vite, Tailwind CSS, Astro, Zustand, TanStack Query.
+- **Backend & datos:** Node.js, Express 5, Python, FastAPI, PostgreSQL (Neon / Docker), Drizzle ORM, Prisma ORM, Zod, SQL.
+- **Auth e integraciones:** JWT (access + refresh httpOnly), Google OAuth 2.0, Upstash QStash (Web Push), Resend, Cloudinary.
+- **Calidad & deploy:** Vitest, Supertest, Testing Library, Playwright, GitHub Actions, pnpm workspaces, Vercel, Docker.
 
 </details>
 
